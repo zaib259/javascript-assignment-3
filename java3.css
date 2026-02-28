@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+header {
+    background: #203a5f;
+
+}
+
+nav {
+    margin: 5px 150px;
+    padding: 5px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+.search-box input {
+    padding: 10px 10px;
+    border: 1px solid #203a5f;
+    border-radius: 5px;
+}
+
+.search-box button {
+    padding: 10px 10px;
+    border: 1px solid green;
+    border-radius: 5px;
+    background: transparent;
+    color: green;
+    cursor: pointer;
+}
+
+.container {
+    margin: 5px 150px;
+}
+
+h2 {
+    margin: 20px;
+    text-align: center;
+    font-weight: normal;
+}
+
+h3 {
+    margin: 5px;
+    text-align: center;
+    font-weight: normal;
+    font-size: 20px;
+}
+
+.row {
+    display: flex;
+    margin-top: 20px;
+}
+
+.box2{
+    min-height: 200px;
+    border: 1px solid black;
+    text-align: center;
+    padding: 20px;
+}
+.danger{
+    text-decoration: none;
+    padding: 8px;
+    min-width: 200px;
+    margin: 3px;
+    background-color: red;
+    border: 1px solid red;
+    color: white;
+    cursor: pointer;
+}
+
+.result{
+    text-align: center;
+}
+
+#clear-output{
+    margin: 10px;
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: 1px solid black;
+    outline: none;
+    cursor: pointer;
+}
+.box {
+    flex: 1;
+    margin: 5px;
+}
+
+.string {
+    background: #203a5f;
+    padding: 10px 20px;
+    text-align: center;
+    color: white;
+    border-radius: 2px;
+    height: 70px;
+    align-items: center;
+}
+
+.inputGroup {
+    display: flex;
+    border: 1px solid black;
+    padding: 10px 15px;
+    height: 70px;
+}
+
+.inputGroup input {
+    flex: 1;
+    padding: 3px 10px;
+    
+}
+#clear{
+    background: transparent;
+    padding: 8px 12px;
+    border: 1px solid black;
+    outline: none;
+    cursor: pointer;
+}
+
+
+footer {
+    background: #203a5f;
+    padding: 10px;
+    color: white;
+    text-align: center;
+}
